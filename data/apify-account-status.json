@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-11-30T01:19:16.259Z",
-  "configured": true,
+  "checkedAt": "2026-11-30T09:25:39.587Z",
+  "configured": false,
   "ok": false,
   "provider": "apify",
   "accountApiConsumesActorCredits": false,
-  "error": "User was not found or authentication token is not valid"
+  "error": "APIFY_API_TOKEN is not configured"
 }

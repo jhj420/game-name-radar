@@ -1,137 +1,40 @@
 {
-  "checkedAt": "2026-11-30T01:19:56.112Z",
+  "checkedAt": "2026-11-30T09:26:08.997Z",
   "accountApiConsumesSearchCredits": false,
-  "configuredKeys": 4,
-  "workingKeys": 4,
-  "uniqueAccountCount": 4,
+  "configuredKeys": 0,
+  "workingKeys": 0,
+  "uniqueAccountCount": 0,
   "duplicateKeyGroups": [],
-  "totalIndependentSearchesLeft": 1000,
-  "accounts": [
-    {
-      "accountFingerprint": "5dfaa092f348",
-      "slotIds": [
-        "1"
-      ],
-      "planName": "Free Plan",
-      "searchesPerMonth": 250,
-      "thisMonthUsage": 0,
-      "totalSearchesLeft": 250,
-      "renewalDate": "2026-12-29"
-    },
-    {
-      "accountFingerprint": "5124b31098ad",
-      "slotIds": [
-        "2"
-      ],
-      "planName": "Free Plan",
-      "searchesPerMonth": 250,
-      "thisMonthUsage": 0,
-      "totalSearchesLeft": 250,
-      "renewalDate": "2026-12-29"
-    },
-    {
-      "accountFingerprint": "fa061d828750",
-      "slotIds": [
-        "3"
-      ],
-      "planName": "Free Plan",
-      "searchesPerMonth": 250,
-      "thisMonthUsage": 0,
-      "totalSearchesLeft": 250,
-      "renewalDate": "2026-12-29"
-    },
-    {
-      "accountFingerprint": "c56df0ffdca3",
-      "slotIds": [
-        "4"
-      ],
-      "planName": "Free Plan",
-      "searchesPerMonth": 250,
-      "thisMonthUsage": 0,
-      "totalSearchesLeft": 250,
-      "renewalDate": "2026-12-29"
-    }
-  ],
+  "totalIndependentSearchesLeft": 0,
+  "accounts": [],
   "slots": [
     {
       "id": "1",
       "envName": "SERPAPI_API_KEY",
-      "configured": true,
-      "ok": true,
-      "accountFingerprint": "5dfaa092f348",
-      "accountStatus": "Active",
-      "planId": "free",
-      "planName": "Free Plan",
-      "planMonthlyPrice": 0,
-      "renewalDate": "2026-12-29",
-      "searchesPerMonth": 250,
-      "thisMonthUsage": 0,
-      "planSearchesLeft": 250,
-      "totalSearchesLeft": 250,
-      "rateLimitPerHour": 250,
-      "checkedAt": "2026-11-30T01:19:55.840Z",
-      "sharedAccount": false,
-      "sharedWithSlots": []
+      "configured": false,
+      "ok": false,
+      "error": null
     },
     {
       "id": "2",
       "envName": "SERPAPI_API_KEY_2",
-      "configured": true,
-      "ok": true,
-      "accountFingerprint": "5124b31098ad",
-      "accountStatus": "Active",
-      "planId": "free",
-      "planName": "Free Plan",
-      "planMonthlyPrice": 0,
-      "renewalDate": "2026-12-29",
-      "searchesPerMonth": 250,
-      "thisMonthUsage": 0,
-      "planSearchesLeft": 250,
-      "totalSearchesLeft": 250,
-      "rateLimitPerHour": 250,
-      "checkedAt": "2026-11-30T01:19:55.928Z",
-      "sharedAccount": false,
-      "sharedWithSlots": []
+      "configured": false,
+      "ok": false,
+      "error": null
     },
     {
       "id": "3",
       "envName": "SERPAPI_API_KEY_3",
-      "configured": true,
-      "ok": true,
-      "accountFingerprint": "fa061d828750",
-      "accountStatus": "Active",
-      "planId": "free",
-      "planName": "Free Plan",
-      "planMonthlyPrice": 0,
-      "renewalDate": "2026-12-29",
-      "searchesPerMonth": 250,
-      "thisMonthUsage": 0,
-      "planSearchesLeft": 250,
-      "totalSearchesLeft": 250,
-      "rateLimitPerHour": 250,
-      "checkedAt": "2026-11-30T01:19:56.020Z",
-      "sharedAccount": false,
-      "sharedWithSlots": []
+      "configured": false,
+      "ok": false,
+      "error": null
     },
     {
       "id": "4",
       "envName": "SERPAPI_API_KEY_4",
-      "configured": true,
-      "ok": true,
-      "accountFingerprint": "c56df0ffdca3",
-      "accountStatus": "Active",
-      "planId": "free",
-      "planName": "Free Plan",
-      "planMonthlyPrice": 0,
-      "renewalDate": "2026-12-29",
-      "searchesPerMonth": 250,
-      "thisMonthUsage": 0,
-      "planSearchesLeft": 250,
-      "totalSearchesLeft": 250,
-      "rateLimitPerHour": 250,
-      "checkedAt": "2026-11-30T01:19:56.112Z",
-      "sharedAccount": false,
-      "sharedWithSlots": []
+      "configured": false,
+      "ok": false,
+      "error": null
     },
     {
       "id": "5",
