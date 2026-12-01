@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-11-30T22:56:07.834Z",
+  "generatedAt": "2026-12-01T03:03:21.946Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2215,
+  "pendingSeo": 2214,
   "channelCounts": {
     "pending": 718,
     "wiki": 7,
-    "online": 1490
+    "online": 1489
   },
   "fastClassCounts": {
     "pending:pending": 718,
     "wiki:pending": 7,
-    "online:pending": 1490
+    "online:pending": 1489
   },
   "strategicCounts": {
     "pending:0": 716,
     "wiki:0": 4,
     "online:3": 7,
-    "online:2": 616,
-    "online:1": 867,
+    "online:2": 618,
+    "online:1": 864,
     "wiki:1": 3,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1444
+      "count": 1442
     },
     {
       "id": "itch-newest-web",
-      "count": 1427
+      "count": 1425
     },
     {
       "id": "itch-new-feed",
-      "count": 1372
+      "count": 1370
     },
     {
       "id": "trends-rising-7d",
@@ -40,15 +40,15 @@
     },
     {
       "id": "itch-new-popular-web",
-      "count": 603
+      "count": 604
     },
     {
       "id": "itch-popular",
-      "count": 603
+      "count": 604
     },
     {
       "id": "trends-rising-30d",
-      "count": 472
+      "count": 473
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -72,7 +72,7 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 101
+      "count": 102
     },
     {
       "id": "steam-latest-indie",
@@ -112,7 +112,7 @@
     },
     {
       "id": "y8-new",
-      "count": 6
+      "count": 7
     },
     {
       "id": "steam-top-wishlist",
@@ -124,7 +124,7 @@
     },
     {
       "id": "lagged-new",
-      "count": 2
+      "count": 3
     },
     {
       "id": "crazygames-new",
@@ -377,6 +377,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Sleepwalking at the Grey Pines Hotel",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 3,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1101,25 +1120,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "WASH 'EM ALL",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
