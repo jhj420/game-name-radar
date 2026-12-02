@@ -1,39 +1,38 @@
 {
-  "generatedAt": "2026-12-02T03:48:50.236Z",
+  "generatedAt": "2026-12-02T10:57:46.401Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2212,
+  "pendingSeo": 2210,
   "channelCounts": {
-    "pending": 718,
-    "wiki": 16,
-    "online": 1478
+    "pending": 719,
+    "wiki": 15,
+    "online": 1476
   },
   "fastClassCounts": {
-    "pending:pending": 718,
-    "wiki:pending": 16,
-    "online:pending": 1478
+    "pending:pending": 719,
+    "wiki:pending": 15,
+    "online:pending": 1476
   },
   "strategicCounts": {
-    "pending:0": 716,
+    "pending:0": 717,
     "wiki:0": 4,
     "online:3": 7,
-    "online:2": 618,
-    "online:1": 853,
-    "wiki:2": 1,
+    "online:2": 617,
+    "online:1": 852,
     "wiki:1": 11,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1431
+      "count": 1430
     },
     {
       "id": "itch-newest-web",
-      "count": 1414
+      "count": 1413
     },
     {
       "id": "itch-new-feed",
-      "count": 1359
+      "count": 1358
     },
     {
       "id": "trends-rising-7d",
@@ -49,7 +48,7 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 473
+      "count": 474
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -57,7 +56,7 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 252
+      "count": 253
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -77,11 +76,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 43
+      "count": 42
     },
     {
       "id": "steam-new",
-      "count": 43
+      "count": 42
     },
     {
       "id": "newgrounds-latest",
@@ -109,11 +108,11 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 22
+      "count": 21
     },
     {
       "id": "y8-new",
-      "count": 7
+      "count": 6
     },
     {
       "id": "steam-top-wishlist",
@@ -125,7 +124,7 @@
     },
     {
       "id": "lagged-new",
-      "count": 3
+      "count": 2
     },
     {
       "id": "crazygames-new",
