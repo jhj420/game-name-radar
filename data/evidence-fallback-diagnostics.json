@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2026-12-03T13:32:20.028Z",
+  "generatedAt": "2026-12-04T01:55:17.778Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2199,
+  "pendingSeo": 2195,
   "channelCounts": {
-    "pending": 721,
-    "wiki": 15,
-    "online": 1463
+    "pending": 725,
+    "wiki": 22,
+    "online": 1448
   },
   "fastClassCounts": {
-    "pending:pending": 721,
-    "wiki:pending": 15,
-    "online:pending": 1463
+    "pending:pending": 725,
+    "wiki:pending": 22,
+    "online:pending": 1448
   },
   "strategicCounts": {
-    "pending:0": 719,
+    "pending:0": 722,
     "wiki:0": 4,
     "online:3": 7,
-    "online:2": 617,
-    "online:1": 839,
-    "wiki:1": 11,
-    "pending:1": 2
+    "online:2": 618,
+    "online:1": 823,
+    "wiki:1": 18,
+    "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1417
+      "count": 1401
     },
     {
       "id": "itch-newest-web",
-      "count": 1400
+      "count": 1384
     },
     {
       "id": "itch-new-feed",
-      "count": 1345
+      "count": 1330
     },
     {
       "id": "trends-rising-7d",
-      "count": 621
+      "count": 626
     },
     {
       "id": "itch-new-popular-web",
-      "count": 604
+      "count": 605
     },
     {
       "id": "itch-popular",
-      "count": 604
+      "count": 605
     },
     {
       "id": "trends-rising-30d",
@@ -52,7 +52,7 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 294
+      "count": 296
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -60,7 +60,7 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 226
+      "count": 228
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -68,7 +68,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 125
+      "count": 126
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -76,11 +76,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 42
+      "count": 43
     },
     {
       "id": "steam-new",
-      "count": 42
+      "count": 43
     },
     {
       "id": "newgrounds-latest",
@@ -89,6 +89,10 @@
     {
       "id": "newgrounds-new",
       "count": 30
+    },
+    {
+      "id": "steam-popular-new",
+      "count": 28
     },
     {
       "id": "newgrounds-daily-top",
@@ -100,15 +104,11 @@
     },
     {
       "id": "itch-featured-feed",
-      "count": 22
+      "count": 24
     },
     {
       "id": "itch-featured",
-      "count": 22
-    },
-    {
-      "id": "steam-popular-new",
-      "count": 21
+      "count": 24
     },
     {
       "id": "y8-new",
@@ -380,6 +380,27 @@
       ]
     },
     {
+      "name": "Gridbound",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 18,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 7,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
       "name": "Trolley Problem Is Not Problem",
       "channel": "online",
       "fastClass": "pending",
@@ -514,27 +535,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 7,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "PW7A",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 16,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
       "strategicCount": 2,
       "sourceCount": 7,
       "sourceIds": [
@@ -734,6 +734,24 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "The Wormchelor: A Dating Show for Worms",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 8,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-new-popular-web",
+        "itch-popular",
+        "itch-featured-feed",
+        "itch-featured"
       ]
     },
     {
@@ -1103,25 +1121,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "WASH 'EM ALL",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
