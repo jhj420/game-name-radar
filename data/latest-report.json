@@ -1,35 +1,35 @@
 {
-  "scannedAt": "2026-12-05T07:57:03.540Z",
+  "scannedAt": "2026-12-05T17:15:25.755Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 196,
+  "totalAdded": 187,
   "sources": [
     {
-      "ok": true,
+      "ok": false,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
-      "total": 36,
-      "added": 34
+      "error": "远程站点返回 429"
+    },
+    {
+      "ok": false,
+      "sourceId": "itch-new-popular-web",
+      "sourceName": "itch.io New & Popular",
+      "error": "远程站点返回 429"
     },
     {
       "ok": true,
-      "sourceId": "itch-new-popular-web",
-      "sourceName": "itch.io New & Popular",
-      "total": 36,
-      "added": 5
-    },
-    {
-      "ok": false,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
-      "error": "远程站点返回 429"
+      "total": 36,
+      "added": 35
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "itch-featured-feed",
       "sourceName": "itch.io Featured Feed",
-      "error": "远程站点返回 429"
+      "total": 10,
+      "added": 0
     },
     {
       "ok": true,
@@ -43,7 +43,7 @@
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 31
+      "added": 37
     },
     {
       "ok": true,
@@ -57,14 +57,14 @@
       "sourceId": "newgrounds-daily-top",
       "sourceName": "Newgrounds Daily Top Five",
       "total": 5,
-      "added": 5
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 9
+      "added": 11
     },
     {
       "ok": true,
@@ -78,14 +78,14 @@
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
       "total": 140,
-      "added": 4
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 41
+      "added": 39
     },
     {
       "ok": false,
@@ -97,22 +97,21 @@
       "ok": true,
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
-      "total": 82,
-      "added": 0
+      "total": 81,
+      "added": 7
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "total": 13,
-      "added": 5
+      "total": 10,
+      "added": 3
     },
     {
-      "ok": true,
+      "ok": false,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "total": 15,
-      "added": 7
+      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
     },
     {
       "ok": false,
@@ -127,25 +126,25 @@
       "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 7,
+      "added": 3
     },
     {
-      "ok": true,
+      "ok": false,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 10,
-      "added": 3
+      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 380,
-  "fastWatchCount": 221,
-  "fastRejectedCount": 224,
+  "fastPassedCount": 381,
+  "fastWatchCount": 222,
+  "fastRejectedCount": 225,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
@@ -157,7 +156,7 @@
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 701,
+  "seoPassedCount": 704,
   "trendEligibleCount": 306,
   "trendPendingCount": 306,
   "trendValidatedCount": 399,
@@ -189,7 +188,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-05T07:57:02.349Z",
+    "checkedAt": "2026-12-05T17:15:24.972Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -238,8 +237,8 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1886,
-    "wiki": 284,
+    "online": 1885,
+    "wiki": 285,
     "pending": 830
   },
   "wikiPrelaunchModelVersion": 2,
@@ -247,7 +246,7 @@
     "priority": 0,
     "prepare": 1,
     "watch": 5,
-    "weak": 278
+    "weak": 279
   },
   "serperVerification": {
     "rushMode": true,
@@ -260,7 +259,7 @@
     "limit": 90,
     "onlineLimit": 63,
     "wikiLimit": 27,
-    "queueSize": 84,
+    "queueSize": 83,
     "verified": 0,
     "verifiedByChannel": {
       "online": 0,
@@ -270,33 +269,29 @@
     "errors": 0,
     "quotaStopped": false,
     "verifiedNames": [],
-    "ranAt": "2026-12-05T07:57:28.847Z"
+    "ranAt": "2026-12-05T17:15:50.051Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2175,
-    "eligibleCount": 3,
-    "queueSize": 3,
-    "verified": 3,
+    "pendingCount": 2172,
+    "eligibleCount": 0,
+    "queueSize": 0,
+    "verified": 0,
     "channelVerified": {
-      "online": 1,
-      "wiki": 2,
+      "online": 0,
+      "wiki": 0,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 1,
-      "watch": 1,
-      "weak": 1,
+      "pass": 0,
+      "watch": 0,
+      "weak": 0,
       "reject": 0,
       "pending": 0
     },
-    "verifiedNames": [
-      "Block Puzzle",
-      "Lost Bitcoin",
-      "Horse Racing Manager"
-    ],
-    "ranAt": "2026-12-05T07:57:29.683Z"
+    "verifiedNames": [],
+    "ranAt": "2026-12-05T17:15:50.749Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -318,10 +313,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-05T07:57:30.979Z"
+    "ranAt": "2026-12-05T17:15:51.750Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-05T07:57:31.055Z",
+    "checkedAt": "2026-12-05T17:15:51.810Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -378,7 +373,7 @@
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-05T07:57:31.160Z"
+    "updatedAt": "2026-12-05T17:15:51.915Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
@@ -441,6 +436,6 @@
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-05T07:57:31.852Z"
+    "ranAt": "2026-12-05T17:15:52.457Z"
   }
 }
