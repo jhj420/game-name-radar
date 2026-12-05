@@ -1,16 +1,16 @@
 {
-  "scannedAt": "2026-12-04T17:27:45.428Z",
+  "scannedAt": "2026-12-05T00:13:24.762Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 215,
+  "totalAdded": 229,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 35
+      "added": 34
     },
     {
       "ok": true,
@@ -20,11 +20,10 @@
       "added": 8
     },
     {
-      "ok": true,
+      "ok": false,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
-      "total": 36,
-      "added": 35
+      "error": "远程站点返回 429"
     },
     {
       "ok": false,
@@ -37,14 +36,14 @@
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 2
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 29
+      "added": 45
     },
     {
       "ok": true,
@@ -65,7 +64,7 @@
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 11
+      "added": 4
     },
     {
       "ok": true,
@@ -86,7 +85,7 @@
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 44
+      "added": 47
     },
     {
       "ok": false,
@@ -99,51 +98,57 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 82,
-      "added": 1
+      "added": 0
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 10,
+      "added": 7
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 15,
+      "added": 8
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 7,
+      "added": 5
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 19,
+      "added": 11
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 9,
+      "added": 4
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 12,
+      "added": 6
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 379,
-  "fastWatchCount": 218,
-  "fastRejectedCount": 211,
+  "fastPassedCount": 380,
+  "fastWatchCount": 227,
+  "fastRejectedCount": 215,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
@@ -155,9 +160,9 @@
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 684,
-  "trendEligibleCount": 305,
-  "trendPendingCount": 305,
+  "seoPassedCount": 698,
+  "trendEligibleCount": 306,
+  "trendPendingCount": 306,
   "trendValidatedCount": 399,
   "risingCount": 3,
   "globalRisingCount": 0,
@@ -165,9 +170,9 @@
     "independent": 0,
     "test-now": 0,
     "page": 3,
-    "watch": 527,
+    "watch": 530,
     "reject": 0,
-    "pending": 2470,
+    "pending": 2467,
     "error": 0
   },
   "trendProvider": "serpapi",
@@ -187,7 +192,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-04T17:27:44.394Z",
+    "checkedAt": "2026-12-05T00:13:23.982Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -205,7 +210,7 @@
   },
   "seoProvider": "duckduckgo-html",
   "seoProviderCounts": {
-    "evidence-fallback": 474,
+    "evidence-fallback": 477,
     "serper+autocomplete": 247,
     "duckduckgo+autocomplete": 102
   },
@@ -224,7 +229,7 @@
   "googleCseUsage": {
     "enabled": false,
     "configuredSlots": 0,
-    "day": "2026-12-04",
+    "day": "2026-12-05",
     "totalDayUsed": 0,
     "totalDailyLimit": 0,
     "slots": {},
@@ -236,16 +241,16 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1897,
-    "wiki": 279,
-    "pending": 824
+    "online": 1888,
+    "wiki": 283,
+    "pending": 829
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
     "priority": 0,
     "prepare": 1,
     "watch": 5,
-    "weak": 273
+    "weak": 277
   },
   "serperVerification": {
     "rushMode": true,
@@ -258,7 +263,7 @@
     "limit": 90,
     "onlineLimit": 63,
     "wikiLimit": 27,
-    "queueSize": 90,
+    "queueSize": 86,
     "verified": 0,
     "verifiedByChannel": {
       "online": 0,
@@ -268,44 +273,33 @@
     "errors": 0,
     "quotaStopped": false,
     "verifiedNames": [],
-    "ranAt": "2026-12-04T17:28:06.475Z"
+    "ranAt": "2026-12-05T00:13:50.635Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2192,
-    "eligibleCount": 14,
-    "queueSize": 14,
-    "verified": 14,
+    "pendingCount": 2178,
+    "eligibleCount": 3,
+    "queueSize": 3,
+    "verified": 3,
     "channelVerified": {
-      "online": 1,
-      "wiki": 13,
+      "online": 0,
+      "wiki": 3,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 1,
-      "watch": 9,
-      "weak": 4,
+      "pass": 0,
+      "watch": 3,
+      "weak": 0,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "Open Floor Plan",
-      "Ready or Not: The Fifth Gate",
-      "Thief: The Dark Project Remastered",
-      "Dumpster Gang",
-      "Aeterna Lucis",
-      "DRAGON QUEST MONSTERS: The Withered World",
-      "Corner Cutters",
-      "Quadrillion Carrots",
-      "Warhammer 40,000: Dawn of War IV",
-      "Rayman Legends Retold",
-      "Fantasy Blacksmith Simulator",
-      "PowerWash Simulator 2 - Barbie™ Pack",
-      "Debauchery & Magic",
-      "Dinghai: The Ocean Pillar"
+      "DungeonBox",
+      "Horde of Distraction",
+      "Dirt Town"
     ],
-    "ranAt": "2026-12-04T17:28:07.310Z"
+    "ranAt": "2026-12-05T00:13:51.172Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -327,10 +321,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-04T17:28:08.556Z"
+    "ranAt": "2026-12-05T00:13:52.018Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-04T17:28:08.635Z",
+    "checkedAt": "2026-12-05T00:13:52.074Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -382,12 +376,12 @@
     "configuredSlots": 0,
     "month": "2026-12",
     "monthUsed": 0,
-    "day": "2026-12-04",
+    "day": "2026-12-05",
     "dayUsed": 0,
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-04T17:28:08.742Z"
+    "updatedAt": "2026-12-05T00:13:52.167Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
@@ -441,15 +435,15 @@
     },
     "pendingByChannel": {
       "online": 358,
-      "wiki": 104
+      "wiki": 107
     },
     "pendingByTier": {
       "strong": 253,
-      "secondary": 159,
+      "secondary": 162,
       "strategic": 50
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-04T17:28:09.400Z"
+    "ranAt": "2026-12-05T00:13:52.583Z"
   }
 }
