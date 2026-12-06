@@ -1,62 +1,62 @@
 {
-  "generatedAt": "2026-12-05T23:18:46.763Z",
+  "generatedAt": "2026-12-06T04:19:32.438Z",
   "totalCandidates": 3000,
   "pendingSeo": 2172,
   "channelCounts": {
-    "pending": 732,
-    "wiki": 8,
-    "online": 1432
+    "pending": 736,
+    "wiki": 7,
+    "online": 1429
   },
   "fastClassCounts": {
-    "pending:pending": 732,
-    "wiki:pending": 8,
-    "online:pending": 1432
+    "pending:pending": 736,
+    "wiki:pending": 7,
+    "online:pending": 1429
   },
   "strategicCounts": {
-    "pending:0": 729,
+    "pending:0": 733,
     "wiki:0": 4,
     "online:3": 7,
-    "online:2": 619,
-    "online:1": 806,
-    "wiki:1": 4,
+    "online:2": 620,
+    "online:1": 802,
+    "wiki:1": 3,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1386
+      "count": 1382
     },
     {
       "id": "itch-newest-web",
-      "count": 1368
+      "count": 1364
     },
     {
       "id": "itch-new-feed",
-      "count": 1314
+      "count": 1310
     },
     {
       "id": "trends-rising-7d",
-      "count": 633
+      "count": 637
     },
     {
       "id": "itch-new-popular-web",
-      "count": 606
+      "count": 607
     },
     {
       "id": "itch-popular",
-      "count": 606
+      "count": 607
     },
     {
       "id": "trends-rising-30d",
-      "count": 480
+      "count": 482
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 299
+      "count": 303
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 256
+      "count": 257
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -64,7 +64,7 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 138
+      "count": 139
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -84,11 +84,11 @@
     },
     {
       "id": "newgrounds-latest",
-      "count": 30
+      "count": 31
     },
     {
       "id": "newgrounds-new",
-      "count": 30
+      "count": 31
     },
     {
       "id": "newgrounds-daily-top",
@@ -108,7 +108,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 14
+      "count": 13
     },
     {
       "id": "y8-new",
@@ -380,27 +380,6 @@
       ]
     },
     {
-      "name": "Gridbound",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 18,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 7,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
       "name": "The Evertree Must Live",
       "channel": "online",
       "fastClass": "pending",
@@ -449,6 +428,27 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 7,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Gridbound",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
       "strategicCount": 2,
       "sourceCount": 7,
       "sourceIds": [
