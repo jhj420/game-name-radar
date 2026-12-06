@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-06T13:59:21.182Z",
+  "generatedAt": "2026-12-06T21:54:56.802Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2170,
+  "pendingSeo": 2168,
   "channelCounts": {
     "pending": 736,
-    "wiki": 7,
-    "online": 1427
+    "wiki": 6,
+    "online": 1426
   },
   "fastClassCounts": {
     "pending:pending": 736,
-    "wiki:pending": 7,
-    "online:pending": 1427
+    "wiki:pending": 6,
+    "online:pending": 1426
   },
   "strategicCounts": {
     "pending:0": 733,
     "wiki:0": 4,
     "online:3": 7,
     "online:2": 619,
-    "online:1": 801,
+    "online:1": 800,
     "wiki:2": 1,
-    "wiki:1": 2,
+    "wiki:1": 1,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1381
+      "count": 1380
     },
     {
       "id": "itch-newest-web",
-      "count": 1363
+      "count": 1362
     },
     {
       "id": "itch-new-feed",
-      "count": 1309
+      "count": 1308
     },
     {
       "id": "trends-rising-7d",
@@ -109,7 +109,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 13
+      "count": 12
     },
     {
       "id": "y8-new",
@@ -378,25 +378,6 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
-      ]
-    },
-    {
-      "name": "The Evertree Must Live",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     },
     {
@@ -754,6 +735,25 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "The Evertree Must Live",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
