@@ -1,42 +1,43 @@
 {
-  "generatedAt": "2026-12-06T06:31:40.487Z",
+  "generatedAt": "2026-12-06T13:59:21.182Z",
   "totalCandidates": 3000,
   "pendingSeo": 2170,
   "channelCounts": {
     "pending": 736,
-    "wiki": 6,
-    "online": 1428
+    "wiki": 7,
+    "online": 1427
   },
   "fastClassCounts": {
     "pending:pending": 736,
-    "wiki:pending": 6,
-    "online:pending": 1428
+    "wiki:pending": 7,
+    "online:pending": 1427
   },
   "strategicCounts": {
     "pending:0": 733,
     "wiki:0": 4,
     "online:3": 7,
     "online:2": 619,
-    "online:1": 802,
+    "online:1": 801,
+    "wiki:2": 1,
     "wiki:1": 2,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1382
+      "count": 1381
     },
     {
       "id": "itch-newest-web",
-      "count": 1364
+      "count": 1363
     },
     {
       "id": "itch-new-feed",
-      "count": 1310
+      "count": 1309
     },
     {
       "id": "trends-rising-7d",
-      "count": 637
+      "count": 638
     },
     {
       "id": "itch-new-popular-web",
@@ -48,11 +49,11 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 482
+      "count": 483
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 303
+      "count": 304
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -64,7 +65,7 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 139
+      "count": 140
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -76,11 +77,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 43
+      "count": 44
     },
     {
       "id": "steam-new",
-      "count": 43
+      "count": 44
     },
     {
       "id": "newgrounds-latest",
@@ -108,7 +109,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 12
+      "count": 13
     },
     {
       "id": "y8-new",
@@ -756,24 +757,6 @@
       ]
     },
     {
-      "name": "The Wormchelor: A Dating Show for Worms",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 8,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-new-popular-web",
-        "itch-popular",
-        "itch-featured-feed",
-        "itch-featured"
-      ]
-    },
-    {
       "name": "Sleepwalking at the Grey Pines Hotel",
       "channel": "online",
       "fastClass": "pending",
@@ -1121,6 +1104,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Debug the Monolith",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [

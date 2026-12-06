@@ -1,29 +1,30 @@
 {
-  "scannedAt": "2026-12-06T06:31:35.205Z",
+  "scannedAt": "2026-12-06T13:58:53.502Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 80,
+  "totalAdded": 252,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 10
+      "added": 36
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
-      "error": "远程站点返回 429"
+      "total": 36,
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
       "total": 36,
-      "added": 21
+      "added": 36
     },
     {
       "ok": true,
@@ -44,14 +45,14 @@
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 0
+      "added": 45
     },
     {
       "ok": true,
       "sourceId": "steam-latest-indie",
       "sourceName": "Steam 最新独立游戏",
       "total": 50,
-      "added": 49
+      "added": 50
     },
     {
       "ok": true,
@@ -65,7 +66,7 @@
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 0
+      "added": 9
     },
     {
       "ok": true,
@@ -86,7 +87,7 @@
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 0
+      "added": 44
     },
     {
       "ok": false,
@@ -99,15 +100,55 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 81,
-      "added": 0
+      "added": 7
+    },
+    {
+      "ok": false,
+      "sourceId": "trends-rising-7d-itch-io",
+      "sourceName": "Trends上涨 7天 · itch io",
+      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+    },
+    {
+      "ok": false,
+      "sourceId": "trends-rising-30d-itch-io",
+      "sourceName": "Trends上涨 30天 · itch io",
+      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+    },
+    {
+      "ok": true,
+      "sourceId": "trends-rising-7d-indie-game",
+      "sourceName": "Trends上涨 7天 · indie game",
+      "total": 8,
+      "added": 4
+    },
+    {
+      "ok": true,
+      "sourceId": "trends-rising-30d-indie-game",
+      "sourceName": "Trends上涨 30天 · indie game",
+      "total": 22,
+      "added": 9
+    },
+    {
+      "ok": true,
+      "sourceId": "trends-rising-7d-horror-game",
+      "sourceName": "Trends上涨 7天 · horror game",
+      "total": 13,
+      "added": 5
+    },
+    {
+      "ok": true,
+      "sourceId": "trends-rising-30d-horror-game",
+      "sourceName": "Trends上涨 30天 · horror game",
+      "total": 12,
+      "added": 3
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
   "fastPassedCount": 382,
-  "fastWatchCount": 219,
-  "fastRejectedCount": 229,
+  "fastWatchCount": 218,
+  "fastRejectedCount": 230,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
@@ -116,7 +157,7 @@
   "trendErrors": 0,
   "trendBatchRan": true,
   "trendQueueSize": 0,
-  "risingDiscoveryRan": false,
+  "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
   "seoPassedCount": 706,
@@ -151,7 +192,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-06T06:31:34.175Z",
+    "checkedAt": "2026-12-06T13:58:52.446Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -169,7 +210,7 @@
   },
   "seoProvider": "duckduckgo-html",
   "seoProviderCounts": {
-    "evidence-fallback": 482,
+    "evidence-fallback": 484,
     "serper+autocomplete": 247,
     "duckduckgo+autocomplete": 102
   },
@@ -200,8 +241,8 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1881,
-    "wiki": 284,
+    "online": 1880,
+    "wiki": 285,
     "pending": 835
   },
   "wikiPrelaunchModelVersion": 2,
@@ -209,7 +250,7 @@
     "priority": 0,
     "prepare": 1,
     "watch": 5,
-    "weak": 278
+    "weak": 279
   },
   "serperVerification": {
     "rushMode": true,
@@ -222,7 +263,7 @@
     "limit": 90,
     "onlineLimit": 63,
     "wikiLimit": 27,
-    "queueSize": 81,
+    "queueSize": 82,
     "verified": 0,
     "verifiedByChannel": {
       "online": 0,
@@ -232,29 +273,32 @@
     "errors": 0,
     "quotaStopped": false,
     "verifiedNames": [],
-    "ranAt": "2026-12-06T06:31:40.259Z"
+    "ranAt": "2026-12-06T13:59:20.857Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
     "pendingCount": 2170,
-    "eligibleCount": 0,
-    "queueSize": 0,
-    "verified": 0,
+    "eligibleCount": 2,
+    "queueSize": 2,
+    "verified": 2,
     "channelVerified": {
       "online": 0,
-      "wiki": 0,
+      "wiki": 2,
       "pending": 0
     },
     "fastRecalculated": {
       "pass": 0,
-      "watch": 0,
-      "weak": 0,
+      "watch": 1,
+      "weak": 1,
       "reject": 0,
       "pending": 0
     },
-    "verifiedNames": [],
-    "ranAt": "2026-12-06T06:31:40.933Z"
+    "verifiedNames": [
+      "The Regreening",
+      "LYSSA: Goddess of Rage"
+    ],
+    "ranAt": "2026-12-06T13:59:21.680Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -276,10 +320,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-06T06:31:41.940Z"
+    "ranAt": "2026-12-06T13:59:22.886Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-06T06:31:42.000Z",
+    "checkedAt": "2026-12-06T13:59:23.020Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -336,7 +380,7 @@
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-06T06:31:42.098Z"
+    "updatedAt": "2026-12-06T13:59:23.115Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
@@ -390,15 +434,15 @@
     },
     "pendingByChannel": {
       "online": 360,
-      "wiki": 98
+      "wiki": 97
     },
     "pendingByTier": {
       "strong": 255,
       "secondary": 151,
-      "strategic": 52
+      "strategic": 51
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-06T06:31:42.695Z"
+    "ranAt": "2026-12-06T13:59:23.685Z"
   }
 }
