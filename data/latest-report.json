@@ -1,30 +1,30 @@
 {
-  "scannedAt": "2026-12-07T03:32:32.609Z",
+  "scannedAt": "2026-12-07T14:16:08.716Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 224,
+  "totalAdded": 252,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 34
+      "added": 35
     },
     {
       "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 7
+      "added": 9
     },
     {
       "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
       "total": 36,
-      "added": 33
+      "added": 36
     },
     {
       "ok": true,
@@ -38,14 +38,14 @@
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 4
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 30
+      "added": 44
     },
     {
       "ok": true,
@@ -59,35 +59,35 @@
       "sourceId": "newgrounds-daily-top",
       "sourceName": "Newgrounds Daily Top Five",
       "total": 5,
-      "added": 0
+      "added": 5
     },
     {
       "ok": true,
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 5
+      "added": 12
     },
     {
       "ok": true,
       "sourceId": "crazygames-new",
       "sourceName": "CrazyGames 新游戏",
       "total": 70,
-      "added": 0
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
       "total": 141,
-      "added": 1
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 43
+      "added": 46
     },
     {
       "ok": false,
@@ -100,7 +100,7 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 81,
-      "added": 0
+      "added": 9
     },
     {
       "ok": false,
@@ -121,33 +121,30 @@
       "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
     },
     {
-      "ok": true,
+      "ok": false,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "total": 18,
-      "added": 6
+      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
     },
     {
-      "ok": true,
+      "ok": false,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 16,
-      "added": 7
+      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
     },
     {
-      "ok": true,
+      "ok": false,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 16,
-      "added": 4
+      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
   "fastPassedCount": 382,
-  "fastWatchCount": 220,
-  "fastRejectedCount": 231,
+  "fastWatchCount": 219,
+  "fastRejectedCount": 232,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
@@ -191,7 +188,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-07T03:32:31.586Z",
+    "checkedAt": "2026-12-07T14:16:08.107Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -209,7 +206,7 @@
   },
   "seoProvider": "duckduckgo-html",
   "seoProviderCounts": {
-    "evidence-fallback": 485,
+    "evidence-fallback": 486,
     "serper+autocomplete": 247,
     "duckduckgo+autocomplete": 102
   },
@@ -272,29 +269,31 @@
     "errors": 0,
     "quotaStopped": false,
     "verifiedNames": [],
-    "ranAt": "2026-12-07T03:33:01.702Z"
+    "ranAt": "2026-12-07T14:16:31.648Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
     "pendingCount": 2167,
-    "eligibleCount": 0,
-    "queueSize": 0,
-    "verified": 0,
+    "eligibleCount": 1,
+    "queueSize": 1,
+    "verified": 1,
     "channelVerified": {
-      "online": 0,
+      "online": 1,
       "wiki": 0,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 0,
+      "pass": 1,
       "watch": 0,
       "weak": 0,
       "reject": 0,
       "pending": 0
     },
-    "verifiedNames": [],
-    "ranAt": "2026-12-07T03:33:02.531Z"
+    "verifiedNames": [
+      "Critter Beat 3D"
+    ],
+    "ranAt": "2026-12-07T14:16:32.140Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -316,10 +315,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-07T03:33:03.798Z"
+    "ranAt": "2026-12-07T14:16:32.926Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-07T03:33:03.875Z",
+    "checkedAt": "2026-12-07T14:16:32.979Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -376,7 +375,7 @@
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-07T03:33:03.975Z"
+    "updatedAt": "2026-12-07T14:16:33.091Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
@@ -429,16 +428,16 @@
       "strategic": 0
     },
     "pendingByChannel": {
-      "online": 360,
+      "online": 361,
       "wiki": 86
     },
     "pendingByTier": {
-      "strong": 255,
-      "secondary": 152,
-      "strategic": 39
+      "strong": 256,
+      "secondary": 151,
+      "strategic": 40
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-07T03:33:04.608Z"
+    "ranAt": "2026-12-07T14:16:33.466Z"
   }
 }
