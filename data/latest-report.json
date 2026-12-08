@@ -1,9 +1,9 @@
 {
-  "scannedAt": "2026-12-08T12:51:00.013Z",
+  "scannedAt": "2026-12-08T14:56:27.748Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 291,
+  "totalAdded": 217,
   "sources": [
     {
       "ok": true,
@@ -38,7 +38,7 @@
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 31
+      "added": 2
     },
     {
       "ok": true,
@@ -52,7 +52,7 @@
       "sourceId": "steam-latest-indie",
       "sourceName": "Steam 最新独立游戏",
       "total": 50,
-      "added": 49
+      "added": 50
     },
     {
       "ok": true,
@@ -66,7 +66,7 @@
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 10
+      "added": 5
     },
     {
       "ok": true,
@@ -87,7 +87,7 @@
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 35
+      "added": 36
     },
     {
       "ok": false,
@@ -100,56 +100,14 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 81,
-      "added": 4
-    },
-    {
-      "ok": true,
-      "sourceId": "trends-rising-7d-itch-io",
-      "sourceName": "Trends上涨 7天 · itch io",
-      "total": 8,
       "added": 2
-    },
-    {
-      "ok": true,
-      "sourceId": "trends-rising-30d-itch-io",
-      "sourceName": "Trends上涨 30天 · itch io",
-      "total": 16,
-      "added": 8
-    },
-    {
-      "ok": true,
-      "sourceId": "trends-rising-7d-indie-game",
-      "sourceName": "Trends上涨 7天 · indie game",
-      "total": 7,
-      "added": 4
-    },
-    {
-      "ok": true,
-      "sourceId": "trends-rising-30d-indie-game",
-      "sourceName": "Trends上涨 30天 · indie game",
-      "total": 22,
-      "added": 14
-    },
-    {
-      "ok": true,
-      "sourceId": "trends-rising-7d-horror-game",
-      "sourceName": "Trends上涨 7天 · horror game",
-      "total": 9,
-      "added": 4
-    },
-    {
-      "ok": true,
-      "sourceId": "trends-rising-30d-horror-game",
-      "sourceName": "Trends上涨 30天 · horror game",
-      "total": 20,
-      "added": 8
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
   "fastPassedCount": 384,
-  "fastWatchCount": 225,
+  "fastWatchCount": 227,
   "fastRejectedCount": 234,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
@@ -159,10 +117,10 @@
   "trendErrors": 0,
   "trendBatchRan": true,
   "trendQueueSize": 0,
-  "risingDiscoveryRan": true,
+  "risingDiscoveryRan": false,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 719,
+  "seoPassedCount": 721,
   "trendEligibleCount": 309,
   "trendPendingCount": 309,
   "trendValidatedCount": 399,
@@ -172,9 +130,9 @@
     "independent": 0,
     "test-now": 0,
     "page": 3,
-    "watch": 531,
+    "watch": 532,
     "reject": 0,
-    "pending": 2466,
+    "pending": 2465,
     "error": 0
   },
   "trendProvider": "serpapi",
@@ -194,7 +152,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-08T12:50:58.970Z",
+    "checkedAt": "2026-12-08T14:56:26.789Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -212,7 +170,7 @@
   },
   "seoProvider": "duckduckgo-html",
   "seoProviderCounts": {
-    "evidence-fallback": 497,
+    "evidence-fallback": 499,
     "serper+autocomplete": 247,
     "duckduckgo+autocomplete": 102
   },
@@ -243,8 +201,8 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1866,
-    "wiki": 297,
+    "online": 1865,
+    "wiki": 298,
     "pending": 837
   },
   "wikiPrelaunchModelVersion": 2,
@@ -252,7 +210,7 @@
     "priority": 0,
     "prepare": 1,
     "watch": 5,
-    "weak": 291
+    "weak": 292
   },
   "serperVerification": {
     "rushMode": true,
@@ -265,7 +223,7 @@
     "limit": 90,
     "onlineLimit": 63,
     "wikiLimit": 27,
-    "queueSize": 83,
+    "queueSize": 82,
     "verified": 0,
     "verifiedByChannel": {
       "online": 0,
@@ -275,32 +233,32 @@
     "errors": 0,
     "quotaStopped": false,
     "verifiedNames": [],
-    "ranAt": "2026-12-08T12:51:29.671Z"
+    "ranAt": "2026-12-08T14:56:33.300Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2157,
+    "pendingCount": 2155,
     "eligibleCount": 2,
     "queueSize": 2,
     "verified": 2,
     "channelVerified": {
-      "online": 0,
-      "wiki": 2,
+      "online": 1,
+      "wiki": 1,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 0,
-      "watch": 2,
-      "weak": 0,
+      "pass": 1,
+      "watch": 0,
+      "weak": 1,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "Drunken Goddess Reflux",
-      "Gunfire Reborn - Lunar Melody"
+      "Tablanette",
+      "Blood of Rome"
     ],
-    "ranAt": "2026-12-08T12:51:30.531Z"
+    "ranAt": "2026-12-08T14:56:33.886Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -322,10 +280,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-08T12:51:31.840Z"
+    "ranAt": "2026-12-08T14:56:34.871Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-08T12:51:31.915Z",
+    "checkedAt": "2026-12-08T14:56:34.919Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -382,7 +340,7 @@
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-08T12:51:32.026Z"
+    "updatedAt": "2026-12-08T14:56:35.026Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
@@ -435,16 +393,16 @@
       "strategic": 0
     },
     "pendingByChannel": {
-      "online": 362,
-      "wiki": 92
+      "online": 363,
+      "wiki": 93
     },
     "pendingByTier": {
-      "strong": 257,
+      "strong": 258,
       "secondary": 159,
-      "strategic": 38
+      "strategic": 39
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-08T12:51:32.676Z"
+    "ranAt": "2026-12-08T14:56:35.527Z"
   }
 }
