@@ -1,9 +1,9 @@
 {
-  "scannedAt": "2026-12-10T04:39:53.986Z",
+  "scannedAt": "2026-12-10T05:47:52.510Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 289,
+  "totalAdded": 182,
   "sources": [
     {
       "ok": true,
@@ -17,7 +17,7 @@
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 28
+      "added": 0
     },
     {
       "ok": true,
@@ -38,14 +38,14 @@
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 2
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 50
+      "added": 36
     },
     {
       "ok": true,
@@ -59,21 +59,21 @@
       "sourceId": "newgrounds-daily-top",
       "sourceName": "Newgrounds Daily Top Five",
       "total": 5,
-      "added": 0
+      "added": 5
     },
     {
       "ok": true,
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 12
+      "added": 6
     },
     {
       "ok": true,
       "sourceId": "crazygames-new",
       "sourceName": "CrazyGames 新游戏",
       "total": 70,
-      "added": 1
+      "added": 0
     },
     {
       "ok": true,
@@ -87,7 +87,7 @@
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 45
+      "added": 16
     },
     {
       "ok": false,
@@ -100,56 +100,14 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 81,
-      "added": 1
-    },
-    {
-      "ok": true,
-      "sourceId": "trends-rising-7d-itch-io",
-      "sourceName": "Trends上涨 7天 · itch io",
-      "total": 5,
       "added": 0
-    },
-    {
-      "ok": true,
-      "sourceId": "trends-rising-30d-itch-io",
-      "sourceName": "Trends上涨 30天 · itch io",
-      "total": 12,
-      "added": 4
-    },
-    {
-      "ok": true,
-      "sourceId": "trends-rising-7d-indie-game",
-      "sourceName": "Trends上涨 7天 · indie game",
-      "total": 10,
-      "added": 9
-    },
-    {
-      "ok": true,
-      "sourceId": "trends-rising-30d-indie-game",
-      "sourceName": "Trends上涨 30天 · indie game",
-      "total": 19,
-      "added": 9
-    },
-    {
-      "ok": true,
-      "sourceId": "trends-rising-7d-horror-game",
-      "sourceName": "Trends上涨 7天 · horror game",
-      "total": 10,
-      "added": 4
-    },
-    {
-      "ok": true,
-      "sourceId": "trends-rising-30d-horror-game",
-      "sourceName": "Trends上涨 30天 · horror game",
-      "total": 11,
-      "added": 5
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
   "fastPassedCount": 388,
-  "fastWatchCount": 219,
+  "fastWatchCount": 221,
   "fastRejectedCount": 249,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
@@ -159,10 +117,10 @@
   "trendErrors": 0,
   "trendBatchRan": true,
   "trendQueueSize": 0,
-  "risingDiscoveryRan": true,
+  "risingDiscoveryRan": false,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 732,
+  "seoPassedCount": 734,
   "trendEligibleCount": 313,
   "trendPendingCount": 313,
   "trendValidatedCount": 399,
@@ -172,9 +130,9 @@
     "independent": 0,
     "test-now": 0,
     "page": 3,
-    "watch": 527,
+    "watch": 531,
     "reject": 0,
-    "pending": 2470,
+    "pending": 2466,
     "error": 0
   },
   "trendProvider": "serpapi",
@@ -194,7 +152,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-10T04:39:53.111Z",
+    "checkedAt": "2026-12-10T05:47:51.546Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -212,7 +170,7 @@
   },
   "seoProvider": "duckduckgo-html",
   "seoProviderCounts": {
-    "evidence-fallback": 510,
+    "evidence-fallback": 516,
     "serper+autocomplete": 247,
     "duckduckgo+autocomplete": 102
   },
@@ -243,8 +201,8 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1849,
-    "wiki": 314,
+    "online": 1848,
+    "wiki": 315,
     "pending": 837
   },
   "wikiPrelaunchModelVersion": 2,
@@ -252,7 +210,7 @@
     "priority": 0,
     "prepare": 1,
     "watch": 5,
-    "weak": 308
+    "weak": 309
   },
   "serperVerification": {
     "rushMode": true,
@@ -275,32 +233,36 @@
     "errors": 0,
     "quotaStopped": false,
     "verifiedNames": [],
-    "ranAt": "2026-12-10T04:40:19.186Z"
+    "ranAt": "2026-12-10T05:47:57.505Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2144,
-    "eligibleCount": 2,
-    "queueSize": 2,
-    "verified": 2,
+    "pendingCount": 2142,
+    "eligibleCount": 6,
+    "queueSize": 6,
+    "verified": 6,
     "channelVerified": {
       "online": 0,
-      "wiki": 2,
+      "wiki": 6,
       "pending": 0
     },
     "fastRecalculated": {
       "pass": 0,
-      "watch": 2,
-      "weak": 0,
+      "watch": 4,
+      "weak": 2,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "Abyssal Lapidary",
-      "Don't Fret"
+      "Wish Upon A Llama",
+      "Inn Over Your Head",
+      "shatAAAAp!",
+      "A Wasteland Full of Cats",
+      "Caves of Qud: Diaspora",
+      "HavenCraft"
     ],
-    "ranAt": "2026-12-10T04:40:19.894Z"
+    "ranAt": "2026-12-10T05:47:58.321Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -322,10 +284,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-10T04:40:20.944Z"
+    "ranAt": "2026-12-10T05:47:59.596Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-10T04:40:21.007Z",
+    "checkedAt": "2026-12-10T05:47:59.670Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -382,7 +344,7 @@
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-10T04:40:21.109Z"
+    "updatedAt": "2026-12-10T05:47:59.773Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
@@ -436,15 +398,15 @@
     },
     "pendingByChannel": {
       "online": 366,
-      "wiki": 101
+      "wiki": 107
     },
     "pendingByTier": {
       "strong": 261,
-      "secondary": 153,
-      "strategic": 53
+      "secondary": 157,
+      "strategic": 55
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-10T04:40:21.643Z"
+    "ranAt": "2026-12-10T05:48:00.418Z"
   }
 }
