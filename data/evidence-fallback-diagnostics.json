@@ -1,38 +1,39 @@
 {
-  "generatedAt": "2026-12-09T13:42:40.604Z",
+  "generatedAt": "2026-12-10T04:40:19.431Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2150,
+  "pendingSeo": 2144,
   "channelCounts": {
     "pending": 738,
-    "wiki": 13,
-    "online": 1399
+    "wiki": 16,
+    "online": 1390
   },
   "fastClassCounts": {
     "pending:pending": 738,
-    "wiki:pending": 13,
-    "online:pending": 1399
+    "wiki:pending": 16,
+    "online:pending": 1390
   },
   "strategicCounts": {
     "pending:0": 736,
     "wiki:0": 4,
     "online:3": 7,
     "online:2": 621,
-    "online:1": 771,
-    "wiki:1": 9,
+    "online:1": 762,
+    "wiki:2": 1,
+    "wiki:1": 11,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1351
+      "count": 1343
     },
     {
       "id": "itch-newest-web",
-      "count": 1333
+      "count": 1325
     },
     {
       "id": "itch-new-feed",
-      "count": 1279
+      "count": 1271
     },
     {
       "id": "trends-rising-7d",
@@ -40,15 +41,15 @@
     },
     {
       "id": "itch-new-popular-web",
-      "count": 607
+      "count": 608
     },
     {
       "id": "itch-popular",
-      "count": 607
+      "count": 608
     },
     {
       "id": "trends-rising-30d",
-      "count": 487
+      "count": 488
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -56,7 +57,7 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 260
+      "count": 261
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -76,11 +77,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 43
+      "count": 44
     },
     {
       "id": "steam-new",
-      "count": 43
+      "count": 44
     },
     {
       "id": "newgrounds-latest",
@@ -108,11 +109,11 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 19
+      "count": 22
     },
     {
       "id": "y8-new",
-      "count": 7
+      "count": 6
     },
     {
       "id": "steam-top-wishlist",
@@ -128,7 +129,7 @@
     },
     {
       "id": "crazygames-new",
-      "count": 2
+      "count": 1
     }
   ],
   "samples": [
@@ -377,6 +378,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "MONEY FACTORY",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1103,25 +1123,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Debug the Monolith",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
