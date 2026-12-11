@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-10T20:19:11.030Z",
+  "generatedAt": "2026-12-11T05:55:48.420Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2136,
+  "pendingSeo": 2132,
   "channelCounts": {
-    "pending": 739,
-    "wiki": 18,
-    "online": 1379
+    "pending": 759,
+    "wiki": 15,
+    "online": 1358
   },
   "fastClassCounts": {
-    "pending:pending": 739,
-    "wiki:pending": 18,
-    "online:pending": 1379
+    "pending:pending": 759,
+    "wiki:pending": 15,
+    "online:pending": 1358
   },
   "strategicCounts": {
-    "pending:0": 737,
+    "pending:0": 757,
     "wiki:0": 4,
-    "online:3": 7,
-    "online:2": 621,
-    "online:1": 751,
-    "wiki:2": 2,
-    "wiki:1": 12,
+    "online:3": 8,
+    "online:2": 620,
+    "online:1": 730,
+    "wiki:2": 1,
+    "wiki:1": 10,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1332
+      "count": 1311
     },
     {
       "id": "itch-newest-web",
-      "count": 1314
+      "count": 1293
     },
     {
       "id": "itch-new-feed",
-      "count": 1260
+      "count": 1239
     },
     {
       "id": "trends-rising-7d",
-      "count": 643
+      "count": 660
     },
     {
       "id": "itch-new-popular-web",
@@ -49,23 +49,23 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 489
+      "count": 496
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 309
+      "count": 321
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 262
+      "count": 264
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 232
+      "count": 239
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 141
+      "count": 146
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -77,11 +77,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 45
+      "count": 44
     },
     {
       "id": "steam-new",
-      "count": 45
+      "count": 44
     },
     {
       "id": "newgrounds-latest",
@@ -100,16 +100,16 @@
       "count": 27
     },
     {
-      "id": "steam-popular-new",
+      "id": "itch-featured-feed",
       "count": 24
     },
     {
-      "id": "itch-featured-feed",
-      "count": 23
+      "id": "itch-featured",
+      "count": 24
     },
     {
-      "id": "itch-featured",
-      "count": 23
+      "id": "steam-popular-new",
+      "count": 21
     },
     {
       "id": "y8-new",
@@ -133,6 +133,27 @@
     }
   ],
   "samples": [
+    {
+      "name": "Midas Crutch",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 3,
+      "sourceCount": 7,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "itch-featured-feed",
+        "itch-featured"
+      ]
+    },
     {
       "name": "Sploob",
       "channel": "online",
@@ -276,6 +297,27 @@
         "itch-featured",
         "itch-new-popular-web",
         "itch-popular"
+      ]
+    },
+    {
+      "name": "orbital",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 7,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "trends-rising-7d-indie-game",
+        "trends-rising-7d"
       ]
     },
     {
@@ -1085,44 +1127,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "First Night",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "smoke and mirrors tester",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
