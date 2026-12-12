@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-11T10:39:34.802Z",
+  "generatedAt": "2026-12-12T03:47:23.372Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2124,
+  "pendingSeo": 2122,
   "channelCounts": {
-    "pending": 769,
-    "wiki": 9,
-    "online": 1346
+    "pending": 782,
+    "wiki": 11,
+    "online": 1329
   },
   "fastClassCounts": {
-    "pending:pending": 769,
-    "wiki:pending": 9,
-    "online:pending": 1346
+    "pending:pending": 782,
+    "wiki:pending": 11,
+    "online:pending": 1329
   },
   "strategicCounts": {
-    "pending:0": 767,
+    "pending:0": 780,
     "wiki:0": 4,
     "online:3": 8,
     "online:2": 619,
-    "online:1": 719,
-    "wiki:1": 5,
+    "online:1": 702,
+    "wiki:1": 7,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1299
+      "count": 1282
     },
     {
       "id": "itch-newest-web",
-      "count": 1281
+      "count": 1264
     },
     {
       "id": "itch-new-feed",
-      "count": 1227
+      "count": 1210
     },
     {
       "id": "trends-rising-7d",
-      "count": 670
+      "count": 682
     },
     {
       "id": "itch-new-popular-web",
@@ -48,23 +48,23 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 501
+      "count": 505
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 325
+      "count": 330
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 265
+      "count": 266
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 245
+      "count": 254
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 151
+      "count": 155
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -76,11 +76,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 43
+      "count": 44
     },
     {
       "id": "steam-new",
-      "count": 43
+      "count": 44
     },
     {
       "id": "newgrounds-latest",
@@ -108,7 +108,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 15
+      "count": 17
     },
     {
       "id": "y8-new",
@@ -398,25 +398,6 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
-      ]
-    },
-    {
-      "name": "MONEY FACTORY",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     },
     {
@@ -774,6 +755,25 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "MONEY FACTORY",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
