@@ -1,54 +1,55 @@
 {
-  "generatedAt": "2026-12-14T14:15:56.730Z",
+  "generatedAt": "2026-12-15T01:54:34.532Z",
   "totalCandidates": 3000,
   "pendingSeo": 2116,
   "channelCounts": {
-    "pending": 793,
-    "wiki": 7,
-    "online": 1316
+    "pending": 798,
+    "wiki": 10,
+    "online": 1308
   },
   "fastClassCounts": {
-    "pending:pending": 793,
-    "wiki:pending": 7,
-    "online:pending": 1316
+    "pending:pending": 798,
+    "wiki:pending": 10,
+    "online:pending": 1308
   },
   "strategicCounts": {
-    "pending:0": 791,
+    "pending:0": 794,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 619,
-    "online:1": 689,
-    "wiki:1": 2,
-    "pending:1": 2
+    "online:2": 620,
+    "online:1": 680,
+    "wiki:2": 1,
+    "wiki:1": 4,
+    "pending:1": 4
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1269
+      "count": 1260
     },
     {
       "id": "itch-newest-web",
-      "count": 1251
+      "count": 1242
     },
     {
       "id": "itch-new-feed",
-      "count": 1197
+      "count": 1188
     },
     {
       "id": "trends-rising-7d",
-      "count": 697
+      "count": 699
     },
     {
       "id": "itch-new-popular-web",
-      "count": 607
+      "count": 609
     },
     {
       "id": "itch-popular",
-      "count": 607
+      "count": 609
     },
     {
       "id": "trends-rising-30d",
-      "count": 508
+      "count": 510
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -60,11 +61,11 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 264
+      "count": 266
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 157
+      "count": 158
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -72,15 +73,15 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 105
+      "count": 106
     },
     {
       "id": "steam-latest-indie",
-      "count": 44
+      "count": 46
     },
     {
       "id": "steam-new",
-      "count": 44
+      "count": 46
     },
     {
       "id": "newgrounds-latest",
@@ -100,15 +101,15 @@
     },
     {
       "id": "itch-featured-feed",
-      "count": 24
+      "count": 26
     },
     {
       "id": "itch-featured",
-      "count": 24
+      "count": 26
     },
     {
       "id": "steam-popular-new",
-      "count": 12
+      "count": 15
     },
     {
       "id": "steam-top-wishlist",
@@ -758,6 +759,25 @@
       ]
     },
     {
+      "name": "Boyfriend Dungeon Pocket's Dimension",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
       "name": "MONEY FACTORY",
       "channel": "online",
       "fastClass": "pending",
@@ -1105,25 +1125,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "First Night",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
