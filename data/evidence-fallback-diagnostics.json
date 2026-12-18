@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-18T12:53:04.454Z",
+  "generatedAt": "2026-12-18T18:10:20.928Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2097,
+  "pendingSeo": 2095,
   "channelCounts": {
     "pending": 803,
     "wiki": 6,
-    "online": 1288
+    "online": 1286
   },
   "fastClassCounts": {
     "pending:pending": 803,
     "wiki:pending": 6,
-    "online:pending": 1288
+    "online:pending": 1286
   },
   "strategicCounts": {
     "pending:0": 801,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 622,
+    "online:2": 620,
     "online:1": 658,
     "wiki:1": 1,
     "pending:1": 2
@@ -24,15 +24,15 @@
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1240
+      "count": 1238
     },
     {
       "id": "itch-newest-web",
-      "count": 1222
+      "count": 1220
     },
     {
       "id": "itch-new-feed",
-      "count": 1169
+      "count": 1167
     },
     {
       "id": "trends-rising-7d",
@@ -111,11 +111,11 @@
       "count": 11
     },
     {
-      "id": "y8-new",
-      "count": 7
+      "id": "steam-top-wishlist",
+      "count": 6
     },
     {
-      "id": "steam-top-wishlist",
+      "id": "y8-new",
       "count": 6
     },
     {
@@ -128,7 +128,7 @@
     },
     {
       "id": "crazygames-new",
-      "count": 2
+      "count": 1
     }
   ],
   "samples": [
@@ -296,24 +296,6 @@
         "itch-featured",
         "itch-new-popular-web",
         "itch-popular"
-      ]
-    },
-    {
-      "name": "Lantern Drift",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 16,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "y8-new"
       ]
     },
     {
@@ -1123,6 +1105,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Idle Watt Machine",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
