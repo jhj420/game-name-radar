@@ -1,39 +1,38 @@
 {
-  "generatedAt": "2026-12-17T21:16:36.096Z",
+  "generatedAt": "2026-12-18T00:47:39.004Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2100,
+  "pendingSeo": 2098,
   "channelCounts": {
-    "pending": 801,
+    "pending": 800,
     "wiki": 8,
-    "online": 1291
+    "online": 1290
   },
   "fastClassCounts": {
-    "pending:pending": 801,
+    "pending:pending": 800,
     "wiki:pending": 8,
-    "online:pending": 1291
+    "online:pending": 1290
   },
   "strategicCounts": {
     "pending:0": 798,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 621,
+    "online:2": 620,
     "online:1": 662,
-    "wiki:2": 1,
-    "wiki:1": 2,
-    "pending:1": 3
+    "wiki:1": 3,
+    "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1243
+      "count": 1242
     },
     {
       "id": "itch-newest-web",
-      "count": 1225
+      "count": 1224
     },
     {
       "id": "itch-new-feed",
-      "count": 1171
+      "count": 1170
     },
     {
       "id": "trends-rising-7d",
@@ -49,18 +48,18 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 512
+      "count": 514
     },
     {
       "id": "trends-rising-7d-horror-game",
       "count": 334
     },
     {
-      "id": "trends-rising-7d-indie-game",
-      "count": 268
+      "id": "trends-rising-30d-horror-game",
+      "count": 270
     },
     {
-      "id": "trends-rising-30d-horror-game",
+      "id": "trends-rising-7d-indie-game",
       "count": 268
     },
     {
@@ -77,11 +76,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 46
+      "count": 45
     },
     {
       "id": "steam-new",
-      "count": 46
+      "count": 45
     },
     {
       "id": "newgrounds-latest",
@@ -101,22 +100,22 @@
     },
     {
       "id": "itch-featured-feed",
-      "count": 25
+      "count": 24
     },
     {
       "id": "itch-featured",
-      "count": 25
+      "count": 24
     },
     {
       "id": "steam-popular-new",
       "count": 13
     },
     {
-      "id": "y8-new",
-      "count": 7
+      "id": "steam-top-wishlist",
+      "count": 6
     },
     {
-      "id": "steam-top-wishlist",
+      "id": "y8-new",
       "count": 6
     },
     {
