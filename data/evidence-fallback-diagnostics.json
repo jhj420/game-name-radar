@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-20T08:46:24.091Z",
+  "generatedAt": "2026-12-20T14:54:50.172Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2090,
+  "pendingSeo": 2089,
   "channelCounts": {
-    "pending": 815,
+    "pending": 816,
     "wiki": 7,
-    "online": 1268
+    "online": 1266
   },
   "fastClassCounts": {
-    "pending:pending": 815,
+    "pending:pending": 816,
     "wiki:pending": 7,
-    "online:pending": 1268
+    "online:pending": 1266
   },
   "strategicCounts": {
-    "pending:0": 813,
+    "pending:0": 814,
     "wiki:0": 5,
     "online:3": 8,
     "online:2": 621,
-    "online:1": 639,
+    "online:1": 637,
     "wiki:1": 2,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1220
+      "count": 1217
     },
     {
       "id": "itch-newest-web",
-      "count": 1202
+      "count": 1199
     },
     {
       "id": "itch-new-feed",
-      "count": 1149
+      "count": 1146
     },
     {
       "id": "trends-rising-7d",
-      "count": 713
+      "count": 714
     },
     {
       "id": "itch-new-popular-web",
@@ -68,7 +68,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 132
+      "count": 133
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -128,7 +128,7 @@
     },
     {
       "id": "crazygames-new",
-      "count": 1
+      "count": 2
     }
   ],
   "samples": [
@@ -296,24 +296,6 @@
         "itch-featured",
         "itch-new-popular-web",
         "itch-popular"
-      ]
-    },
-    {
-      "name": "Neon Void",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 16,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "y8-new"
       ]
     },
     {
@@ -1123,6 +1105,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Idle Watt Machine",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
