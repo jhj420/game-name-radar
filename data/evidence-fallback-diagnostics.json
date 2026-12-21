@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-20T22:53:35.832Z",
+  "generatedAt": "2026-12-21T02:11:38.066Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2088,
+  "pendingSeo": 2087,
   "channelCounts": {
-    "pending": 819,
-    "wiki": 8,
-    "online": 1261
+    "pending": 822,
+    "wiki": 7,
+    "online": 1258
   },
   "fastClassCounts": {
-    "pending:pending": 819,
-    "wiki:pending": 8,
-    "online:pending": 1261
+    "pending:pending": 822,
+    "wiki:pending": 7,
+    "online:pending": 1258
   },
   "strategicCounts": {
-    "pending:0": 817,
+    "pending:0": 820,
     "wiki:0": 5,
     "online:3": 8,
     "online:2": 620,
-    "online:1": 633,
-    "wiki:1": 3,
+    "online:1": 630,
+    "wiki:1": 2,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1213
+      "count": 1210
     },
     {
       "id": "itch-newest-web",
-      "count": 1195
+      "count": 1192
     },
     {
       "id": "itch-new-feed",
-      "count": 1142
+      "count": 1139
     },
     {
       "id": "trends-rising-7d",
-      "count": 717
+      "count": 720
     },
     {
       "id": "itch-new-popular-web",
@@ -48,19 +48,19 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 524
+      "count": 528
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 338
-    },
-    {
-      "id": "trends-rising-7d-indie-game",
-      "count": 274
+      "count": 339
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 274
+      "count": 276
+    },
+    {
+      "id": "trends-rising-7d-indie-game",
+      "count": 275
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -68,11 +68,11 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 134
+      "count": 135
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 111
+      "count": 113
     },
     {
       "id": "steam-latest-indie",
@@ -108,7 +108,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 13
+      "count": 12
     },
     {
       "id": "steam-top-wishlist",
