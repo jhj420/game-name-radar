@@ -1,62 +1,62 @@
 {
-  "generatedAt": "2026-12-21T19:02:52.617Z",
+  "generatedAt": "2026-12-22T01:29:52.869Z",
   "totalCandidates": 3000,
   "pendingSeo": 2087,
   "channelCounts": {
-    "pending": 832,
+    "pending": 834,
     "wiki": 7,
-    "online": 1248
+    "online": 1246
   },
   "fastClassCounts": {
-    "pending:pending": 832,
+    "pending:pending": 834,
     "wiki:pending": 7,
-    "online:pending": 1248
+    "online:pending": 1246
   },
   "strategicCounts": {
-    "pending:0": 830,
+    "pending:0": 832,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 620,
-    "online:1": 620,
+    "online:2": 621,
+    "online:1": 617,
     "wiki:1": 2,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1200
+      "count": 1198
     },
     {
       "id": "itch-newest-web",
-      "count": 1182
+      "count": 1180
     },
     {
       "id": "itch-new-feed",
-      "count": 1129
+      "count": 1127
     },
     {
       "id": "trends-rising-7d",
-      "count": 727
+      "count": 729
     },
     {
       "id": "itch-new-popular-web",
-      "count": 609
+      "count": 610
     },
     {
       "id": "itch-popular",
-      "count": 609
+      "count": 610
     },
     {
       "id": "trends-rising-30d",
-      "count": 536
+      "count": 539
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 342
+      "count": 344
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 282
+      "count": 283
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -72,7 +72,7 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 115
+      "count": 117
     },
     {
       "id": "steam-latest-indie",
@@ -796,6 +796,25 @@
       ]
     },
     {
+      "name": "Dungeon runner",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
       "name": "The Evertree Must Live",
       "channel": "online",
       "fastClass": "pending",
@@ -1105,25 +1124,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Idle Watt Machine",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
