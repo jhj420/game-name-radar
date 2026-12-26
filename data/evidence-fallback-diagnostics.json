@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-26T08:43:04.729Z",
+  "generatedAt": "2026-12-26T15:20:01.544Z",
   "totalCandidates": 3000,
   "pendingSeo": 2082,
   "channelCounts": {
-    "pending": 865,
+    "pending": 868,
     "wiki": 6,
-    "online": 1211
+    "online": 1208
   },
   "fastClassCounts": {
-    "pending:pending": 865,
+    "pending:pending": 868,
     "wiki:pending": 6,
-    "online:pending": 1211
+    "online:pending": 1208
   },
   "strategicCounts": {
-    "pending:0": 863,
+    "pending:0": 866,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 622,
-    "online:1": 581,
+    "online:2": 623,
+    "online:1": 577,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1163
+      "count": 1159
     },
     {
       "id": "itch-newest-web",
-      "count": 1145
+      "count": 1141
     },
     {
       "id": "itch-new-feed",
-      "count": 1092
+      "count": 1088
     },
     {
       "id": "trends-rising-7d",
-      "count": 760
+      "count": 763
     },
     {
       "id": "itch-new-popular-web",
@@ -48,7 +48,7 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 552
+      "count": 553
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -56,11 +56,11 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 291
+      "count": 292
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 282
+      "count": 283
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -68,7 +68,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 148
+      "count": 150
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -119,16 +119,16 @@
       "count": 6
     },
     {
+      "id": "lagged-new",
+      "count": 4
+    },
+    {
       "id": "poki-new",
       "count": 4
     },
     {
-      "id": "lagged-new",
-      "count": 3
-    },
-    {
       "id": "crazygames-new",
-      "count": 1
+      "count": 2
     }
   ],
   "samples": [
