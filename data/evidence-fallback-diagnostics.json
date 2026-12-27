@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-26T23:06:57.188Z",
+  "generatedAt": "2026-12-27T02:38:00.419Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2081,
+  "pendingSeo": 2080,
   "channelCounts": {
-    "pending": 868,
-    "wiki": 6,
-    "online": 1207
+    "pending": 869,
+    "online": 1205,
+    "wiki": 6
   },
   "fastClassCounts": {
-    "pending:pending": 868,
-    "wiki:pending": 6,
-    "online:pending": 1207
+    "pending:pending": 869,
+    "online:pending": 1205,
+    "wiki:pending": 6
   },
   "strategicCounts": {
-    "pending:0": 866,
+    "pending:0": 867,
+    "online:1": 574,
     "wiki:0": 5,
     "online:3": 8,
     "online:2": 623,
-    "online:1": 576,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1159
+      "count": 1157
     },
     {
       "id": "itch-newest-web",
-      "count": 1140
+      "count": 1138
     },
     {
       "id": "itch-new-feed",
-      "count": 1088
+      "count": 1085
     },
     {
       "id": "trends-rising-7d",
-      "count": 763
+      "count": 765
     },
     {
       "id": "itch-new-popular-web",
@@ -52,7 +52,7 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 360
+      "count": 361
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -68,7 +68,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 150
+      "count": 151
     },
     {
       "id": "trends-rising-30d-itch-io",
