@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:29:37.310Z",
+  "generatedAt": "2026-12-27T16:40:32.014Z",
   "totalCandidates": 3000,
   "pendingSeo": 2078,
   "channelCounts": {
@@ -48,7 +48,7 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 553
+      "count": 554
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -56,7 +56,7 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 292
+      "count": 293
     },
     {
       "id": "trends-rising-7d-indie-game",
