@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-27T21:05:03.399Z",
+  "generatedAt": "2026-12-28T01:13:03.771Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2078,
+  "pendingSeo": 2077,
   "channelCounts": {
-    "pending": 870,
+    "pending": 872,
     "wiki": 6,
-    "online": 1202
+    "online": 1199
   },
   "fastClassCounts": {
-    "pending:pending": 870,
+    "pending:pending": 872,
     "wiki:pending": 6,
-    "online:pending": 1202
+    "online:pending": 1199
   },
   "strategicCounts": {
-    "pending:0": 868,
+    "pending:0": 870,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 623,
-    "online:1": 571,
+    "online:2": 622,
+    "online:1": 569,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1154
+      "count": 1152
     },
     {
       "id": "itch-newest-web",
-      "count": 1135
+      "count": 1133
     },
     {
       "id": "itch-new-feed",
-      "count": 1083
+      "count": 1081
     },
     {
       "id": "trends-rising-7d",
-      "count": 765
+      "count": 767
     },
     {
       "id": "itch-new-popular-web",
@@ -48,7 +48,7 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 556
+      "count": 557
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -56,7 +56,7 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 293
+      "count": 294
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -68,7 +68,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 152
+      "count": 154
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -111,20 +111,20 @@
       "count": 11
     },
     {
-      "id": "y8-new",
-      "count": 7
-    },
-    {
       "id": "steam-top-wishlist",
       "count": 6
     },
     {
-      "id": "lagged-new",
-      "count": 4
+      "id": "y8-new",
+      "count": 6
     },
     {
       "id": "poki-new",
       "count": 4
+    },
+    {
+      "id": "lagged-new",
+      "count": 3
     },
     {
       "id": "crazygames-new",
