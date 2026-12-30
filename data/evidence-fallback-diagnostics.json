@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-12-30T11:21:45.870Z",
+  "generatedAt": "2026-12-30T18:44:34.757Z",
   "totalCandidates": 3000,
   "pendingSeo": 2072,
   "channelCounts": {
-    "pending": 887,
+    "pending": 889,
     "wiki": 6,
-    "online": 1179
+    "online": 1177
   },
   "fastClassCounts": {
-    "pending:pending": 887,
+    "pending:pending": 889,
     "wiki:pending": 6,
-    "online:pending": 1179
+    "online:pending": 1177
   },
   "strategicCounts": {
-    "pending:0": 885,
+    "pending:0": 887,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 622,
-    "online:1": 549,
+    "online:2": 623,
+    "online:1": 546,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1132
+      "count": 1130
     },
     {
       "id": "itch-newest-web",
-      "count": 1113
+      "count": 1111
     },
     {
       "id": "itch-new-feed",
-      "count": 1061
+      "count": 1059
     },
     {
       "id": "trends-rising-7d",
-      "count": 781
+      "count": 782
     },
     {
       "id": "itch-new-popular-web",
-      "count": 611
+      "count": 612
     },
     {
       "id": "itch-popular",
-      "count": 611
+      "count": 612
     },
     {
       "id": "trends-rising-30d",
-      "count": 564
+      "count": 566
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -56,7 +56,7 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 298
+      "count": 299
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -68,11 +68,11 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 160
+      "count": 161
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 124
+      "count": 125
     },
     {
       "id": "steam-latest-indie",
@@ -378,6 +378,26 @@
         "itch-new-popular-web",
         "itch-popular",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "CRACK",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 6,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "steam-popular-new",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1105,25 +1125,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Kitty Timber Gunner",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
