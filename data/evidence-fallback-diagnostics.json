@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-31T00:09:30.175Z",
+  "generatedAt": "2026-12-31T06:31:08.704Z",
   "totalCandidates": 3000,
   "pendingSeo": 2072,
   "channelCounts": {
-    "pending": 889,
+    "pending": 891,
     "wiki": 6,
-    "online": 1177
+    "online": 1175
   },
   "fastClassCounts": {
-    "pending:pending": 889,
+    "pending:pending": 891,
     "wiki:pending": 6,
-    "online:pending": 1177
+    "online:pending": 1175
   },
   "strategicCounts": {
-    "pending:0": 887,
+    "pending:0": 889,
     "wiki:0": 5,
     "online:3": 8,
     "online:2": 623,
-    "online:1": 546,
+    "online:1": 544,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1130
+      "count": 1128
     },
     {
       "id": "itch-newest-web",
-      "count": 1111
+      "count": 1109
     },
     {
       "id": "itch-new-feed",
-      "count": 1059
+      "count": 1057
     },
     {
       "id": "trends-rising-7d",
-      "count": 782
+      "count": 784
     },
     {
       "id": "itch-new-popular-web",
@@ -63,12 +63,12 @@
       "count": 288
     },
     {
-      "id": "trends-rising-30d-indie-game",
-      "count": 162
+      "id": "trends-rising-7d-itch-io",
+      "count": 163
     },
     {
-      "id": "trends-rising-7d-itch-io",
-      "count": 161
+      "id": "trends-rising-30d-indie-game",
+      "count": 162
     },
     {
       "id": "trends-rising-30d-itch-io",
