@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2027-01-01T02:12:34.801Z",
+  "generatedAt": "2027-01-01T09:51:10.554Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2072,
+  "pendingSeo": 2071,
   "channelCounts": {
-    "pending": 892,
+    "pending": 896,
     "wiki": 6,
-    "online": 1174
+    "online": 1169
   },
   "fastClassCounts": {
-    "pending:pending": 892,
+    "pending:pending": 896,
     "wiki:pending": 6,
-    "online:pending": 1174
+    "online:pending": 1169
   },
   "strategicCounts": {
-    "pending:0": 890,
+    "pending:0": 894,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 624,
-    "online:1": 542,
+    "online:2": 623,
+    "online:1": 538,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1126
+      "count": 1122
     },
     {
       "id": "itch-newest-web",
-      "count": 1107
+      "count": 1103
     },
     {
       "id": "itch-new-feed",
-      "count": 1055
+      "count": 1051
     },
     {
       "id": "trends-rising-7d",
-      "count": 785
+      "count": 788
     },
     {
       "id": "itch-new-popular-web",
@@ -48,15 +48,15 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 566
+      "count": 570
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 364
+      "count": 366
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 299
+      "count": 303
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -64,7 +64,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 163
+      "count": 164
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -111,20 +111,20 @@
       "count": 11
     },
     {
-      "id": "y8-new",
-      "count": 7
-    },
-    {
       "id": "steam-top-wishlist",
       "count": 6
     },
     {
-      "id": "lagged-new",
-      "count": 4
+      "id": "y8-new",
+      "count": 6
     },
     {
       "id": "poki-new",
       "count": 4
+    },
+    {
+      "id": "lagged-new",
+      "count": 3
     },
     {
       "id": "crazygames-new",
