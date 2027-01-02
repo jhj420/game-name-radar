@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2027-01-02T14:06:25.307Z",
+  "generatedAt": "2027-01-02T19:29:37.497Z",
   "totalCandidates": 3000,
   "pendingSeo": 2070,
   "channelCounts": {
-    "pending": 904,
+    "pending": 908,
     "wiki": 7,
-    "online": 1159
+    "online": 1155
   },
   "fastClassCounts": {
-    "pending:pending": 904,
+    "pending:pending": 908,
     "wiki:pending": 7,
-    "online:pending": 1159
+    "online:pending": 1155
   },
   "strategicCounts": {
-    "pending:0": 902,
+    "pending:0": 904,
+    "pending:1": 4,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 623,
-    "online:1": 528,
-    "wiki:1": 2,
-    "pending:1": 2
+    "online:2": 624,
+    "online:1": 523,
+    "wiki:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1112
+      "count": 1107
     },
     {
       "id": "itch-newest-web",
-      "count": 1093
+      "count": 1088
     },
     {
       "id": "itch-new-feed",
-      "count": 1041
+      "count": 1036
     },
     {
       "id": "trends-rising-7d",
-      "count": 797
+      "count": 800
     },
     {
       "id": "itch-new-popular-web",
-      "count": 612
+      "count": 613
     },
     {
       "id": "itch-popular",
-      "count": 612
+      "count": 613
     },
     {
       "id": "trends-rising-30d",
-      "count": 573
+      "count": 574
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -56,15 +56,15 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 306
+      "count": 307
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 288
+      "count": 290
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 167
+      "count": 168
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -91,20 +91,20 @@
       "count": 30
     },
     {
+      "id": "itch-featured-feed",
+      "count": 27
+    },
+    {
+      "id": "itch-featured",
+      "count": 27
+    },
+    {
       "id": "newgrounds-daily-top",
       "count": 27
     },
     {
       "id": "newgrounds-top",
       "count": 27
-    },
-    {
-      "id": "itch-featured-feed",
-      "count": 24
-    },
-    {
-      "id": "itch-featured",
-      "count": 24
     },
     {
       "id": "steam-popular-new",
@@ -418,6 +418,24 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Kill The King",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-new-popular-web",
+        "itch-popular",
+        "itch-featured-feed",
+        "itch-featured"
       ]
     },
     {
@@ -1112,25 +1130,6 @@
       "sourceIds": [
         "itch-featured-feed",
         "itch-featured",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "brainfrog",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
         "itch-new-popular-web",
         "itch-popular"
       ]
